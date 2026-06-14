@@ -11,7 +11,7 @@ pipeline {
     stage('Build') {
       steps {
         echo 'Building...'
-        sh 'node --version'
+        bat 'node --version'
       }
     }
 
@@ -23,7 +23,7 @@ pipeline {
 
     stage('Deploy') {
       steps {
-        sh 'docker build -t rafay-cicd-project .'
+        bat 'docker build -t rafay-cicd-project .'
         echo 'Deployed!'
       }
     }
